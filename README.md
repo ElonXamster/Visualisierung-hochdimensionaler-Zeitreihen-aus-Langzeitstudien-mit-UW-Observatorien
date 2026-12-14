@@ -9,3 +9,10 @@ The visualization of high-dimensional data from the LoVe Ocean Observatory, usin
 dimensions and displaying the low-dimensional representation in the gui of the ”LoVe Visualization tool”.
 
 ![Alt text](images/pic13.png)
+![Alt text](images/pic15.png)
+![Alt text](images/pic17.png)
+![Alt text](images/pic18.png)
+![Alt text](images/Screenshot164504.png)
+![Alt text](images/Screenshot164621.png)
+![Alt text](images/Screenshot164715.png)
+![Alt text](images/Screenshot164833.png)
