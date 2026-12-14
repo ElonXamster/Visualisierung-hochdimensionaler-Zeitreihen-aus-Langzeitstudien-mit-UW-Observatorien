@@ -7,3 +7,5 @@ The flexible way to select the data for these algorithms was a priority to allow
 
 The visualization of high-dimensional data from the LoVe Ocean Observatory, using Python and its libraries, was successfully done by reducing the
 dimensions and displaying the low-dimensional representation in the gui of the ”LoVe Visualization tool”.
+
+![Alt text](images/pic13.png)
